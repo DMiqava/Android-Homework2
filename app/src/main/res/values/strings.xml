@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">davaleba2</string>
+
+    <!-- SPLASH SCREEN STRINGS -->
+    <string name="dramatic_coffee_image">Dramatic image of a coffee cup surrounded by coffee beans.</string>
+    <string name="splash_title">Fall in Love with Coffee in Blissful Delight!</string>
+    <string name="splash_subtitle">Welcome to our cozy coffee corner, where every cup is a delightful treat for you.</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- DETAIL SCREEN STRINGS -->
+    <string name="detail_header">Detail</string>
+    <string name="caffe_mocha_title">Caffe Mocha</string>
+    <string name="ice_hot_label">Ice/Hot</string>
+    <string name="rating_value">4.8 (230)</string>
+    <string name="description_header">Description</string>
+    <string name="caffe_mocha_desc">A cappuccino is an approximately 150 ml (5 oz) beverage, with 25 ml of espresso coffee and 85ml of fresh milk the fo.. Read More</string>
+    <string name="size_header">Size</string>
+    <string name="price_label">Price</string>
+    <string name="current_price">$ 4.53</string>
+    <string name="buy_now_button">Buy Now</string>
+    <string name="back_button_desc">Back Button</string>
+    <string name="favorite_button_desc">Favorite Button</string>
+    <string name="detail_image_desc">Caffe Mocha drink</string>
+
+    <!-- ORDER SCREEN STRINGS (NEW) -->
+    <string name="order_header">Order</string>
+    <string name="order_deliver">Deliver</string>
+    <string name="order_pickup">Pick Up</string>
+    <string name="delivery_address_header">Delivery Address</string>
+    <string name="address_line1">Jl. Kpg Sutoyo</string>
+    <string name="address_line2">Kpg. Sutoyo No. 620, Bilzen, Tanjungbalai.</string>
+    <string name="edit_address">Edit Address</string>
+    <string name="add_note">Add Note</string>
+    <string name="coffee_details_placeholder">Deep Foam</string>
+    <string name="discount_message">1 Discount is Applies</string>
+    <string name="payment_summary_header">Payment Summary</string>
+    <string name="delivery_fee_label">Delivery Fee</string>
+    <string name="delivery_fee_value">$ 1.0</string>
+    <string name="payment_method">Cash/Wallet</string>
+    <string name="total_value">$ 5.53</string>
+    <string name="final_order_button">Order</string>
+    <string name="total_label">Total</string>
+    <string name="final_total_value">$ 5.53</string>
+
+</resources>

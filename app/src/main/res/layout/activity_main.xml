@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout: Coffee Splash Screen using RelativeLayout
+    The ID 'main' is added to the root layout to fix the R.id.main error
+    in MainActivity.kt, allowing for WindowInsets handling.
+-->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    tools:context=".MainActivity">
+
+    <!-- 1. Full-Screen Background Image (Fits the parent size) -->
+    <ImageView
+        android:id="@+id/image_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/cofee"
+        android:contentDescription="@string/dramatic_coffee_image" />
+    <!-- NOTE: Ensure 'coffee_beans_and_cup.jpg' is in your drawable folder -->
+
+    <!-- 2. Dark Gradient Overlay for Readability (Covers the whole screen) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/gradient_overlay" />
+
+    <!-- 3. Bottom Content Container (Anchors all text and button to the bottom) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:paddingBottom="48dp"
+        android:layout_alignParentBottom="true">
+
+        <!-- 4. Main Title -->
+        <TextView
+            android:id="@+id/text_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/splash_title"
+            android:textColor="@android:color/white"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="16dp"
+            tools:text="Fall in Love with Coffee in Blissful Delight!"/>
+
+        <!-- 5. Subtitle/Description -->
+        <TextView
+            android:id="@+id/text_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/splash_subtitle"
+            android:textColor="#CCCCCC"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"
+            tools:text="Welcome to our cozy coffee corner, where every cup is a delightful treat for you."/>
+
+        <!-- 6. Get Started Button (Custom color: #D2896A) -->
+        <Button
+            android:id="@+id/btn_get_started"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/get_started"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp"
+            android:textAllCaps="false"
+            android:backgroundTint="#D2896A"
+            android:elevation="8dp"
+            />
+    </LinearLayout>
+
+</RelativeLayout>

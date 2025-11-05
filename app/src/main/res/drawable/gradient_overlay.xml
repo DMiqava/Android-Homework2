@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Drawable Resource: Dark Gradient Overlay (gradient_overlay.xml)
+    This creates a vertical gradient (angle=270, top to bottom)
+    that transitions from fully transparent (top) to solid black (bottom)
+    to enhance text visibility over the background image.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <gradient
+        android:angle="270"
+        android:startColor="#00000000"
+        android:centerColor="#C0000000"
+        android:endColor="#FF000000"
+        android:type="linear" />
+</shape>
